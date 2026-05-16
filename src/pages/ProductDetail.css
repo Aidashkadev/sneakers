@@ -1,0 +1,150 @@
+.detail {
+  padding: 40px 60px;
+}
+
+.back-btn {
+  background: none;
+  border: 1px solid #2a2a2a;
+  color: #aaa;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  margin-bottom: 40px;
+  transition: all 0.2s;
+}
+
+.back-btn:hover {
+  border-color: #fff;
+  color: #fff;
+}
+
+.detail-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: start;
+}
+
+.detail-image {
+  background: #111;
+  border-radius: 20px;
+  padding: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #1f1f1f;
+}
+
+.detail-image img {
+  width: 100%;
+  max-height: 400px;
+  object-fit: contain;
+}
+
+.detail-brand {
+  color: #ff3c3c;
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.detail-info h1 {
+  font-size: 42px;
+  font-weight: 900;
+  margin: 10px 0 20px;
+  line-height: 1.1;
+}
+
+.detail-desc {
+  color: #888;
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+
+.detail-sizes p {
+  color: #555;
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.sizes-grid {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.size-tag {
+  background: #111;
+  border: 1px solid #2a2a2a;
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.detail-price {
+  font-size: 36px;
+  font-weight: 900;
+  margin-bottom: 30px;
+  color: #fff;
+}
+
+.detail-btns {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.buy-btn {
+  background: #ff3c3c;
+  color: #fff;
+  border: none;
+  padding: 16px 36px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: background 0.2s;
+  flex: 1;
+}
+
+.buy-btn:hover {
+  background: #e02020;
+}
+
+.fav-btn-detail {
+  background: #111;
+  border: 1px solid #2a2a2a;
+  color: #ff3c3c;
+  font-size: 24px;
+  width: 54px;
+  height: 54px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.fav-btn-detail.active {
+  background: #ff3c3c;
+  color: #fff;
+  border-color: #ff3c3c;
+}
+
+.detail-state {
+  text-align: center;
+  padding: 100px;
+  color: #555;
+  font-size: 18px;
+}
+
+.detail-state.error {
+  color: #ff3c3c;
+}

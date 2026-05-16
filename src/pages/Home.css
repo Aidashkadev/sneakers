@@ -1,0 +1,109 @@
+.home {
+  padding-bottom: 60px;
+}
+
+.hero {
+  min-height: 500px;
+  background: linear-gradient(135deg, #0a0a0a 0%, #1a0a0a 50%, #0a0a0a 100%);
+  display: flex;
+  align-items: center;
+  padding: 60px;
+  border-bottom: 1px solid #1f1f1f;
+}
+
+.hero-text {
+  max-width: 600px;
+}
+
+.hero-sub {
+  color: #ff3c3c;
+  font-size: 12px;
+  letter-spacing: 4px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.hero-text h1 {
+  font-size: 64px;
+  font-weight: 900;
+  line-height: 1.1;
+  letter-spacing: -2px;
+  margin-bottom: 20px;
+}
+
+.hero-text h1 span {
+  color: #ff3c3c;
+}
+
+.hero-desc {
+  color: #888;
+  font-size: 16px;
+  margin-bottom: 36px;
+}
+
+.hero-btn {
+  background: #ff3c3c;
+  color: #fff;
+  border: none;
+  padding: 16px 36px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.hero-btn:hover {
+  background: #e02020;
+}
+
+.brands-section {
+  padding: 60px;
+}
+
+.brands-section h2 {
+  font-size: 13px;
+  letter-spacing: 4px;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.brands-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.brand-card {
+  border-radius: 16px;
+  padding: 30px;
+  cursor: pointer;
+  transition: transform 0.2s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 220px;
+  position: relative;
+  overflow: hidden;
+}
+
+.brand-card:hover {
+  transform: scale(1.03);
+}
+
+.brand-label {
+  font-size: 28px;
+  font-weight: 900;
+  color: rgba(255,255,255,0.9);
+  letter-spacing: 2px;
+  z-index: 2;
+}
+
+.brand-card img {
+  width: 160px;
+  object-fit: contain;
+  margin-top: 10px;
+}
