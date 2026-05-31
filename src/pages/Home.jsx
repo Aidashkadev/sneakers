@@ -4,10 +4,23 @@ import { useDispatch } from "react-redux";
 import { fetchSneakers } from "../redux/slices/sneakersSlice";
 import "./Home.css";
 
+
 const brands = [
-  { name: "Nike", color: "#e8c840", img: "https://images.stockx.com/images/Nike-Dunk-Low-Retro-White-Black-Panda-Product.jpg" },
-  { name: "Adidas", color: "#4a90d9", img: "https://images.stockx.com/images/Adidas-Samba-OG-White-Black-Gum-Product.jpg" },
-  { name: "Jordan", color: "#c0392b", img: "https://images.stockx.com/images/Air-Jordan-1-Retro-High-OG-Chicago-2015-Product.jpg" },
+  {
+    name: "NIKE",
+    gradient: "linear-gradient(135deg, #111, #333)",
+    img: "https://www.truetosole.hu/cdn/shop/products/True-to-Sole-Nike-Dunk-Low-Retro-Black-White-02_e864066a-9b7a-4dbd-b618-5037ad79108d.png?v=1653054125&width=1000",
+  },
+  {
+    name: "ADIDAS",
+    gradient: "linear-gradient(135deg, #0f172a, #334155)",
+    img: "https://cdn-old.kickavenue.com/eyJidWNrZXQiOiJraWNrYXZlbnVlLWFzc2V0cyIsImtleSI6InByb2R1Y3RzLzU3Mjg3LzBlMWM1Nzk1YTUxYzNlMDU3Y2NkNTA2NDdlMDM2ZTdlLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTQwMH19fQ==",
+  },
+  {
+    name: "JORDAN",
+    gradient: "linear-gradient(135deg, #7f1d1d, #dc2626)",
+    img: "https://ir.ebaystatic.com/pictures/aw/pics/sneakers/s_l640_9652c740d2.png",
+  },
 ];
 
 const Home = () => {
@@ -15,7 +28,7 @@ const Home = () => {
   const dispatch = useDispatch();
 
   const handleBrand = (brand) => {
-    dispatch(fetchSneakers());
+    dispatch(fetchSneakers(brand));
     navigate(`/catalog?brand=${brand}`);
   };
 
@@ -23,9 +36,9 @@ const Home = () => {
     <div className="home">
       <div className="hero">
         <div className="hero-text">
-          <p className="hero-sub">NEW COLLECTION 2025</p>
+          <p className="hero-sub">NEW COLLECTION 2026</p>
           <h1>FIND YOUR <span>PERFECT</span> SNEAKER</h1>
-          <p className="hero-desc">Брендовые кроссовки с доставкой по Кыргызстану</p>
+          <p className="hero-desc">Первые брендовые кроссовки в Кыргызстане</p>
           <button className="hero-btn" onClick={() => navigate("/catalog")}>
             Shop Now →
           </button>
@@ -39,7 +52,7 @@ const Home = () => {
             <div
               key={b.name}
               className="brand-card"
-              style={{ backgroundColor: b.color }}
+              style={{ background: b.gradient }}
               onClick={() => handleBrand(b.name)}
             >
               <span className="brand-label">{b.name}</span>

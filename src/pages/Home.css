@@ -60,50 +60,86 @@
 }
 
 .brands-section {
-  padding: 60px;
+  padding: 80px 40px;
+  background: #050505;
 }
 
 .brands-section h2 {
-  font-size: 13px;
-  letter-spacing: 4px;
-  color: #555;
+  color: white;
+  font-size: 14px;
+  letter-spacing: 5px;
   margin-bottom: 30px;
 }
 
 .brands-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 16px;
+  gap: 25px;
 }
 
 .brand-card {
-  border-radius: 16px;
-  padding: 30px;
-  cursor: pointer;
-  transition: transform 0.2s;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  min-height: 220px;
   position: relative;
+  height: 260px;
+
+  border-radius: 24px;
   overflow: hidden;
+
+  cursor: pointer;
+  transition: 0.3s ease;
+
+  display: flex;
+  align-items: center;
+  padding: 30px;
 }
 
 .brand-card:hover {
-  transform: scale(1.03);
+  transform: translateY(-8px);
 }
 
-.brand-label {
-  font-size: 28px;
-  font-weight: 900;
-  color: rgba(255,255,255,0.9);
-  letter-spacing: 2px;
+.brand-content {
   z-index: 2;
 }
 
+.brand-content h3 {
+  color: rgb(0, 0, 0);
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.brand-content p {
+  color: rgba(50, 9, 255, 0.7);
+  font-size: 16px;
+}
+
 .brand-card img {
-  width: 160px;
+  position: absolute;
+  right: -20px;
+  bottom: -10px;
+
+  width: 240px;
   object-fit: contain;
-  margin-top: 10px;
+
+  transition: 0.3s ease;
+}
+
+.brand-card:hover img {
+  transform: scale(1.08) rotate(-5deg);
+}
+@media (max-width: 900px) {
+  .brands-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .brand-card {
+    height: 220px;
+  }
+
+  .brand-card img {
+    width: 180px;
+  }
+
+  .brand-content h3 {
+    font-size: 32px;
+  }
 }
